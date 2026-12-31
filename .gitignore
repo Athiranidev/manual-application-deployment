@@ -1,0 +1,10 @@
+.venv/
+releases/*/.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.working
+/current
+
